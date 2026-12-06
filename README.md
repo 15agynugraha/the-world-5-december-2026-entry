@@ -1,7 +1,8 @@
 <div align="center">
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-news--image--20261205-12138ba?style=for-the-badge)](https://make.fun/bounty/news-image-20261205)
-[![node](https://img.shields.io/badge/Node-22+-339933?style=flat-square)](https://nodejs.org)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/imxago58-code/the-world-5-december-2026-entry/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/imxago58-code/the-world-5-december-2026-entry/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 # The World — Saturday 5 December 2026
 
