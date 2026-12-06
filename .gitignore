@@ -1,0 +1,5 @@
+out/
+out2/
+run*.png
+main.ts.written
+*.tgz
